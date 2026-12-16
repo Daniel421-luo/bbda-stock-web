@@ -1,30 +1,30 @@
 {
-  "update_time": "2026-12-15 22:55:10",
+  "update_time": "2026-12-16 02:53:28",
   "indices": {
     "sh000001": {
       "name": "上证指数",
-      "price": 3627.56,
-      "change": -0.14
+      "price": 3622.21,
+      "change": -0.15
     },
     "sz399001": {
       "name": "深证成指",
-      "price": 10771.87,
-      "change": 0.21
+      "price": 10767.35,
+      "change": -0.04
     },
     "sz399006": {
       "name": "创业板指",
-      "price": 2329.16,
-      "change": 0.28
+      "price": 2339.46,
+      "change": 0.44
     },
     "sh000300": {
       "name": "沪深300",
-      "price": 3991.33,
-      "change": -0.17
+      "price": 3988.84,
+      "change": -0.06
     },
     "sh000852": {
       "name": "中证1000",
-      "price": 6195.61,
-      "change": 0.35
+      "price": 6181.88,
+      "change": -0.22
     }
   },
   "sectors": {
@@ -32,7 +32,7 @@
     "turnover_top": []
   },
   "market": {
-    "limit_up_count": 5937,
+    "limit_up_count": 0,
     "rising_count": 0,
     "falling_count": 0
   }
